@@ -23,7 +23,7 @@ Admins can always book. To let a team member book too, switch on **↩️ Return
   <Step title="Open the order">
     In the chat, open **Orders** and find the shipped order.
   </Step>
-  <Step title="Tap ↩️ Return">
+  <Step title="Tap More ▾ → ↩️ Return pickup">
     The form is filled in from Shopify: items, address, weight, and the warehouse it shipped from. Pick the reason and what the customer wants (a refund or a replacement), check it and book.
   </Step>
   <Step title="Send the customer the message">
@@ -59,7 +59,7 @@ Home also shows **Returns and refunds** for the current month:
 
 ## Send an order again (after RTO)
 
-When a **prepaid** order comes back undelivered, **🔁 Ship again** shows on its order card. It books the same parcel out again with your courier, without a second Shopify order, and gives you the label and tracking.
+When a **prepaid** order comes back undelivered, **🔁 Ship again** shows on its order card (under **More ▾** if it isn't the main button). It books the same parcel out again with your courier, without a second Shopify order, and gives you the label and tracking.
 
 ## Send an order again (lost by the courier)
 
@@ -78,7 +78,7 @@ For a delivered order, **🔄 Send replacement** books a replacement shipment. A
 
 When an order is stuck, misplaced or refused on its way, you can ask your courier company to mark it RTO (return to origin) and send it back to you. You then get it back to reuse, or, if the courier loses it, you can claim the money from them.
 
-1. Open the customer's order in the Orders panel. On a shipped order that isn't delivered yet, tap **🔙 Ask courier to RTO**.
+1. Open the customer's order in the Orders panel. On a shipped order that isn't delivered yet, tap **More ▾** → **🔙 Ask courier to RTO**.
 2. Pick why it should come back (stuck, misplaced, customer refused, or other) and add a few words if you like.
 3. Tap **Ask for RTO**.
 
@@ -96,7 +96,7 @@ From then on, the inbox checks with the courier and moves the request along by i
 
 If it's delivered to the customer after all, the request closes by itself.
 
-All requests are in the **RTO requests** list in the Courier tab. **Home** shows the ones that need you: not marked RTO 2 days after asking, still not back 10 days after being marked, back and not checked yet, lost with no claim, or a claim not paid after 15 days. The month's numbers on Home add how many were asked, came back and were lost, and how much was claimed and paid.
+All requests are in **RTO requests** on the [Courier page](#the-courier-page). **Home** shows the ones that need you: not marked RTO 2 days after asking, still not back 10 days after being marked, back and not checked yet, lost with no claim, or a claim not paid after 15 days. The month's numbers on Home add how many were asked, came back and were lost, and how much was claimed and paid.
 
 ### RTO asks typed in your courier groups
 
@@ -111,14 +111,22 @@ From then on, whenever you or a ticked staff member write **RTO** with an order 
 
 ### Reconcile with the courier
 
-At the top of **RTO requests** in the Courier tab:
+On the Courier page, under **RTO requests**:
 
-- **Stage chips** (All, Asked, Coming back, Back, Lost, Claim raised, Closed), each with its count. Tap one to see only those.
-- **Totals** for what's on the list: how many were asked, came back and were lost, how much was claimed, how much was received and how much is still pending.
-- **⬇ Download sheet** gives a spreadsheet of every request (or only the stage you're looking at): order, tracking number, customer, reason, when and how it was asked, stage, the courier's status, dates back or lost, claim and payment amounts and dates, and the outcome. Use it to check against the courier's own statement.
+- **The numbers at the top**: open, back with you, lost, and claim money still pending. Tap one to see only those.
+- **The filter** next to the search box: Needs action, All open, Asked, Coming back, Back with you, Lost, Claim raised or Closed, each with its count.
+- **⬇ Sheet** gives a spreadsheet of every request (or only the stage you're looking at): order, tracking number, customer, reason, when and how it was asked, stage, the courier's status, dates back or lost, claim and payment amounts and dates, and the outcome. Use it to check against the courier's own statement.
 
 Closed requests stay on the list for 90 days, and always in the sheet.
 
-## The Courier tab
+## The Courier page
 
-The **Courier** tab in the Orders panel shows everything booked from the inbox in four lists: **Returns**, **Replacements**, **Sent again** and **RTO requests**, with each one's latest status. Returns that are back show whether they were refunded or replaced, or are still waiting.
+**Courier** is on the left bar (on a phone, in the tab bar at the bottom), for admins and people with **↩️ Returns** switched on. It covers all your WhatsApp numbers in one place, in four lists: **Returns**, **Replacements**, **Sent again** and **RTO requests**.
+
+- **The numbers at the top** show how each list stands, such as open, back with you, or trouble on the way. Tap one to see only those.
+- **The filter** opens on **Needs action** when something needs you, otherwise on everything still open. Change it to see finished ones too.
+- **Search** by order number, tracking number or customer name.
+
+On a computer each list is a table; on a phone, a card for each order. Every row has **one main button** for the next step, like **Refund or replace** for a return that's back, or **Received OK** for an RTO. Everything else is under **⋯** (on a phone it opens from the bottom of the screen). Risky steps, like **Mark lost** or **Cancel** a return, are only ever inside **⋯**, in red.
+
+Tap the order number to open that customer's chat. Tap a tracking number to copy it.
