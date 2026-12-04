@@ -1,15 +1,15 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "oneCommerce Help",
-  "description": "How to use the oneCommerce WhatsApp team inbox: link your number, add your team, answer chats, use Shopify and AI help.",
+  "name": "oneCommerce CRM Help",
+  "description": "How to use oneCommerce CRM, the WhatsApp team inbox: link your number, add your team, answer chats, use Shopify and AI help.",
   "colors": {
-    "primary": "#00463C",
-    "light": "#40DC3A",
-    "dark": "#00463C"
+    "primary": "#1447E6",
+    "light": "#5B8CFF",
+    "dark": "#1447E6"
   },
   "fonts": {
-    "family": "Inter"
+    "family": "Geist"
   },
   "favicon": "/favicon.svg",
   "logo": {
