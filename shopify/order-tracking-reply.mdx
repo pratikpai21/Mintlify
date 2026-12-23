@@ -32,6 +32,7 @@ Some orders get their own message instead:
 | has a delivery problem (a failed or missed delivery) | a "sorry, it's held up" message saying you're checking; from day 3, the day 3 and day 4 messages |
 | shows as delivered, but they're asking about it | "it shows as delivered; we're checking"; from day 3, the day 3 and day 4 messages |
 | has come back to you | "it has come back to us; our team will message you" |
+| has a return pickup that nobody has collected yet (with [courier returns](/add-ons/courier-returns)) | the pickup's tracking number and link, and that you're following it up |
 | isn't shipped yet | "it's being prepared for dispatch" |
 | can't be found | a request to send their order number |
 
@@ -56,6 +57,7 @@ In the chat, every automatic message shows as **🤖 Automatic**. It doesn't cou
 - Whenever an order needs a look, a 🤖 note in the chat says why, for example "order #1042 shows as delivered" or "no order for this number".
 - If the automatic check ever stops working, order questions are still answered: the inbox spots them by their words ("order", "parcel", "kab aayega", "ऑर्डर कुठे"…) and sends the same replies. The chat gets a 🤖 note saying so, admins get a notification, and Home shows a warning until it works again.
 - If someone on the team has already replied after the customer's last message, the inbox stays quiet and leaves it to them.
+- If an order is already delivered and the customer writes about something else, such as a bill or a new product they want, they get no order reply. The chat gets a 🤖 note for your team.
 - A plain "Ok", "Yes", "Thanks" or 👍 is an answer to your team, not a question, so it gets no automatic reply.
 - When your team is already talking with the customer, the inbox leaves it to them. If someone on the team wrote in the chat in the last 12 hours (a question like "has it come yet?" or just "I've asked the courier, I'll let you know"), or the customer uses WhatsApp's reply on a team member's message, the inbox stays quiet, unless they send the order number you asked for.
 - If no order can be found, the customer is asked for their order number at most once a week. If they write again before then, your team gets a note instead.
@@ -77,7 +79,15 @@ If you share a WhatsApp group with your courier company, the inbox can chase lat
 - what the customer says is happening, in a line or two (for example "courier called but never came; needs it by Friday"),
 - on how many days the customer has asked, and since when.
 
-If the customer is waiting for a newer parcel booked on the courier's website (see above), the post gives that parcel's order number and AWB, not the old delivered one. The post never includes the customer's name or phone number. Each order is posted at most once a day. If the customer chases again on a later day, the post says "2nd follow-up", and so on. Orders that haven't shipped yet have no AWB, so they aren't posted. Refunds aren't posted either: when the customer asks about a refund or money back, or the order already has a refund, it's left for your team. The chat gets a 🤖 note either way, so your team knows what happened.
+If the customer is waiting for a newer parcel booked on the courier's website (see above), the post gives that parcel's order number and AWB, not the old delivered one. The post never includes the customer's name or phone number. Each order is posted at most once a day. If the customer chases again on a later day, the post says "2nd follow-up", and so on. An order is only posted when the customer's own new message says the parcel hasn't come or asks where it is, so a question about a bill or a new order isn't. Orders that haven't shipped yet have no AWB, so they aren't posted. Refunds aren't posted either: when the customer asks about a refund or money back, or the order already has a refund, it's left for your team. The chat gets a 🤖 note either way, so your team knows what happened.
+
+**Return pickups too.** With [courier returns](/add-ons/courier-returns) connected, a customer who says nobody came to collect their return, or asks when it will be collected, is also posted in the group. The post says "Return pickup escalation" and has the **pickup's own AWB**, not the delivery one. Each pickup is posted at most once a day.
+
+- **Booked in the inbox?** The AWB is already known.
+- **Booked on the courier's website?** Send the pickup's AWB to the customer in the chat, or add it as an internal note. The inbox finds it there.
+- **Not posted:** pickups with no AWB in the chat, and ones the courier shows as collected, cancelled or lost. Your team gets a 🤖 note instead.
+
+If a customer asks for a replacement and no replacement parcel is found, nothing is posted either, and your team gets a note.
 
 To set it up, first follow the group in **WhatsApp groups**. Then, under **Escalate delivery problems to a WhatsApp group** in **Settings** → **Shopify**, pick the number that posts, the group and the people to tag, tick the box and tap **Save escalation**.
 
