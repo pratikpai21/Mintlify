@@ -71,6 +71,7 @@
         "pages": [
           "account/security",
           "account/plans-and-credits",
+          "account/paying-and-cancelling",
           "account/safe-whatsapp-use"
         ]
       },
